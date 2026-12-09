@@ -12,6 +12,7 @@
 			line-height: 1.6;
 			color: #222;
 			background: #f2f5f9;
+
 		}
 
 		main {
@@ -51,10 +52,19 @@
 		<p>This is a simple web page built with HTML and CSS.</p>
 		<p>Use the buttons below to explore the page.</p>
 		<div class="buttons">
-			<button type="button">Home</button>
+			<button type="button" id="b1" onclick="
+      value=calcu();
+       alert(value);
+        ">Home</button>
 			<button type="button">Learn More</button>
 			<button type="button">Contact</button>
 		</div>
 	</main>
+  <script>
+    function calcu(){
+      let value1=3, value2=5;
+      return value1+value2
+    }
+  </script>
 </body>
 </html>
